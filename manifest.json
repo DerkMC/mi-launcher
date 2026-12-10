@@ -1,0 +1,13 @@
+{
+  "name": "EventLauncher Pack",
+  "version": "2026-12-10T05:35:20.927Z",
+  "enforce": {
+    "mods": true,
+    "resourcepacks": false,
+    "shaderpacks": false
+  },
+  "mods": [],
+  "resourcepacks": [],
+  "shaderpacks": [],
+  "config": []
+}
