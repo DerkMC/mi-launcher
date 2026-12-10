@@ -1,18 +1,12 @@
 {
   "name": "EventLauncher Pack",
-  "version": "2026-12-10T06:13:31.335Z",
+  "version": "2026-12-10T06:24:35.311Z",
   "enforce": {
     "mods": true,
     "resourcepacks": false,
     "shaderpacks": false
   },
   "mods": [
-    {
-      "name": "DEDsafio4RuletaFanProjectFabric-1.3.2.jar",
-      "url": "https://raw.githubusercontent.com/DerkMC/mi-launcher/main/server-files/mods/DEDsafio4RuletaFanProjectFabric-1.3.2.jar",
-      "sha1": "caebce219e1d04639d5cfcd138e8446a8bbb1946",
-      "size": 70813569
-    },
     {
       "name": "fabric-api-0.116.19-1.21.1.jar",
       "url": "https://raw.githubusercontent.com/DerkMC/mi-launcher/main/server-files/mods/fabric-api-0.116.19-1.21.1.jar",
