@@ -21,7 +21,7 @@
     },
     {
       "name": "watermedia_binaries-3.0.4.jar",
-      "url": "https://raw.githubusercontent.com/DerkMC/mi-launcher/main/server-files/mods/watermedia_binaries-3.0.4.jar",
+      "url": "https://github.com/DerkMC/mi-launcher/releases/download/archivos/watermedia_binaries-3.0.4.jar",
       "sha1": "351b4a0af4f304da9607ad8fa8a1421dd6047536",
       "size": 152516392
     },
